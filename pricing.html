@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="StrangeFawkes Consulting builds and trains a private AI agent for your business's back end — inbox, scheduling, reviews, invoices — then hands it over. It's yours." />
+    <link rel="icon" href="data:," />
+    <title>Pricing — StrangeFawkes Consulting</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --paper: #f6f4ee;
+        --paper-2: #efece2;
+        --ink: #1b1a16;
+        --ink-soft: #45423a;
+        --ink-faint: #6f6a5e;
+        --line: #d8d2c2;
+        --ember: #b34a17;
+        --ember-strong: #96400f;
+        --pine: #16211c;
+        --pine-2: #1e2d26;
+        --pine-text: #e9e6da;
+        --pine-soft: #b9beb2;
+        --card: #fffdf7;
+        --good: #2e6b34;
+        --shadow: 0 18px 40px -18px rgba(27, 26, 22, 0.35);
+        --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
+        --sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
+        --mono: "IBM Plex Mono", ui-monospace, monospace;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --paper: #14120f;
+          --paper-2: #1a1813;
+          --ink: #ece7da;
+          --ink-soft: #c6c0b1;
+          --ink-faint: #98917f;
+          --line: #38342a;
+          --ember: #e07c40;
+          --ember-strong: #eda066;
+          --pine: #0d130f;
+          --pine-2: #16211b;
+          --pine-text: #ece7da;
+          --pine-soft: #a9aea0;
+          --card: #1e1b16;
+          --good: #7cc487;
+          --shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.7);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        * { transition: none !important; }
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: var(--sans);
+        font-size: 17px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      img { max-width: 100%; display: block; }
+      a { color: var(--ember); }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+      /* ---------- top bar ---------- */
+      .topbar {
+        position: sticky; top: 0; z-index: 40;
+        background: color-mix(in srgb, var(--paper) 92%, transparent);
+        backdrop-filter: blur(8px);
+        border-bottom: 1px solid var(--line);
+      }
+      .topbar-in { display: flex; align-items: center; gap: 20px; min-height: 64px; }
+      .wordmark { font-family: var(--serif); font-weight: 700; font-size: 1.22rem; color: var(--ink); text-decoration: none; letter-spacing: -0.01em; white-space: nowrap; }
+      .wordmark em { font-style: italic; color: var(--ember); }
+      .topnav { margin-left: auto; display: flex; align-items: center; gap: 4px; }
+      .topnav a.navlink {
+        color: var(--ink-soft); text-decoration: none; font-size: 0.92rem; font-weight: 500;
+        padding: 10px 12px; min-height: 40px; display: inline-flex; align-items: center;
+      }
+      .topnav a.navlink:hover { color: var(--ink); }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        min-height: 44px; padding: 10px 20px;
+        font-family: var(--sans); font-weight: 600; font-size: 0.98rem;
+        text-decoration: none; border: 1px solid transparent; cursor: pointer;
+        border-radius: 4px; transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+      }
+      .btn-ember { background: var(--ember); color: #fff8ef; }
+      .btn-ember:hover { background: var(--ember-strong); }
+      .btn-ghost { background: transparent; color: var(--ink); border-color: var(--ink-faint); }
+      .btn-ghost:hover { border-color: var(--ink); }
+      .btn-light { background: var(--pine-text); color: var(--pine); }
+      .btn-light:hover { background: #ffffff; }
+      @media (prefers-color-scheme: dark) { .btn-light:hover { background: #d9d4c4; } }
+      .topbar .btn { min-height: 40px; padding: 8px 16px; font-size: 0.92rem; }
+      @media (max-width: 760px) { .topnav a.navlink { display: none; } }
+      @media (max-width: 560px) {
+        .topbar .btn { display: none; }
+        .wordmark { font-size: 1.1rem; }
+      }
+
+      /* ---------- hero ---------- */
+      .hero { padding: 72px 0 0; }
+      .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 48px; align-items: start; }
+      @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; gap: 32px; } .hero { padding-top: 44px; } }
+      .hero h1 {
+        font-family: var(--serif); font-weight: 600; letter-spacing: -0.015em;
+        font-size: clamp(2.5rem, 5.4vw, 4.1rem); line-height: 1.04; margin: 0 0 22px;
+      }
+      .hero h1 em { font-style: italic; color: var(--ember); }
+      .hero .lede { font-size: 1.16rem; color: var(--ink-soft); margin: 0 0 30px; max-width: 34rem; }
+      .hero .lede strong { color: var(--ink); }
+      .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+      .cta-note { font-size: 0.9rem; color: var(--ink-faint); margin-top: 14px; }
+      .hero-photo { position: relative; }
+      .hero-photo img { border-radius: 6px; box-shadow: var(--shadow); aspect-ratio: 16 / 10; object-fit: cover; width: 100%; }
+      .hero-photo figcaption {
+        font-family: var(--mono); font-size: 0.78rem; color: var(--ink-faint);
+        margin-top: 10px; letter-spacing: 0.01em;
+      }
+      .ledger {
+        display: grid; grid-template-columns: repeat(3, 1fr); gap: 0;
+        border-top: 2px solid var(--ink); margin-top: 64px;
+      }
+      .ledger div { padding: 20px 24px 26px 0; }
+      .ledger div + div { border-left: 1px solid var(--line); padding-left: 24px; }
+      .ledger .num { font-family: var(--serif); font-size: 2rem; font-weight: 600; line-height: 1.1; display: block; }
+      .ledger .lbl { color: var(--ink-soft); font-size: 0.95rem; display: block; margin-top: 6px; }
+      @media (max-width: 760px) {
+        .ledger { grid-template-columns: 1fr; }
+        .ledger div { padding: 16px 0 18px; }
+        .ledger div + div { border-left: none; border-top: 1px solid var(--line); padding-left: 0; }
+      }
+
+      /* ---------- sections ---------- */
+      section { padding: 84px 0; }
+      .sec-head { max-width: 44rem; margin-bottom: 40px; }
+      .sec-head h2 {
+        font-family: var(--serif); font-weight: 600; letter-spacing: -0.01em;
+        font-size: clamp(1.9rem, 3.6vw, 2.7rem); line-height: 1.12; margin: 0 0 14px;
+      }
+      .sec-head p { color: var(--ink-soft); font-size: 1.08rem; margin: 0; }
+      .rule { border: none; border-top: 1px solid var(--line); margin: 0; }
+
+      /* problem */
+      .problem-grid { display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 52px; align-items: center; }
+      @media (max-width: 900px) { .problem-grid { grid-template-columns: 1fr; gap: 28px; } }
+      .problem-grid img { border-radius: 6px; box-shadow: var(--shadow); aspect-ratio: 3 / 2; object-fit: cover; width: 100%; }
+      .problem-copy h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(1.9rem, 3.6vw, 2.7rem); line-height: 1.12; margin: 0 0 16px; letter-spacing: -0.01em; }
+      .problem-copy p { color: var(--ink-soft); font-size: 1.08rem; margin: 0 0 16px; }
+      .problem-copy p strong { color: var(--ink); }
+      .pain-list { list-style: none; margin: 22px 0 0; padding: 0; }
+      .pain-list li { padding: 10px 0 10px 26px; position: relative; border-top: 1px solid var(--line); color: var(--ink-soft); }
+      .pain-list li::before { content: "—"; position: absolute; left: 0; color: var(--ember); font-weight: 700; }
+
+      /* workstreams ledger */
+      .stream { display: grid; grid-template-columns: 64px 240px 1fr; gap: 20px; padding: 26px 0; border-top: 1px solid var(--line); align-items: baseline; }
+      .stream:last-child { border-bottom: 1px solid var(--line); }
+      .stream .no { font-family: var(--mono); color: var(--ember); font-size: 0.95rem; }
+      .stream h3 { font-family: var(--serif); font-size: 1.35rem; font-weight: 600; margin: 0; line-height: 1.25; }
+      .stream p { margin: 0; color: var(--ink-soft); }
+      @media (max-width: 760px) {
+        .stream { grid-template-columns: 40px 1fr; }
+        .stream p { grid-column: 2; }
+      }
+
+      /* control / demo */
+      .control { background: var(--pine); color: var(--pine-text); }
+      .control .sec-head h2 { color: var(--pine-text); }
+      .control .sec-head p { color: var(--pine-soft); }
+      .control-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 52px; align-items: start; }
+      @media (max-width: 900px) { .control-grid { grid-template-columns: 1fr; gap: 32px; } }
+      .guardrails { list-style: none; margin: 0; padding: 0; }
+      .guardrails li { padding: 18px 0; border-top: 1px solid var(--pine-2); }
+      .guardrails li:first-child { border-top: none; padding-top: 0; }
+      .guardrails h3 { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; margin: 0 0 6px; }
+      .guardrails p { margin: 0; color: var(--pine-soft); }
+      .demo {
+        background: var(--card); color: var(--ink); border-radius: 8px; padding: 22px;
+        box-shadow: var(--shadow);
+      }
+      .demo-tag { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-faint); margin: 0 0 12px; }
+      .demo-item { border: 1px solid var(--line); border-radius: 6px; padding: 16px; }
+      .demo-item .from { font-weight: 700; font-size: 0.95rem; }
+      .demo-item .subj { color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 12px; }
+      .demo-draft { background: var(--paper-2); border-radius: 6px; padding: 14px 16px; font-size: 0.96rem; }
+      .demo-draft .draft-tag { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ember); display: block; margin-bottom: 6px; }
+      .demo-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+      .demo-actions button {
+        min-height: 44px; padding: 10px 18px; border-radius: 4px; cursor: pointer;
+        font-family: var(--sans); font-weight: 600; font-size: 0.95rem; border: 1px solid var(--ink-faint);
+        background: transparent; color: var(--ink);
+      }
+      .demo-actions button.approve { background: var(--good); border-color: var(--good); color: #fff; }
+      .demo-actions button:hover { filter: brightness(1.06); }
+      .demo-status { margin-top: 14px; font-size: 0.95rem; min-height: 1.5em; color: var(--ink-soft); }
+      .demo-status strong { color: var(--ink); }
+
+      /* steps */
+      .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+      @media (max-width: 980px) { .steps { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
+      .step { border-top: 3px solid var(--ink); padding-top: 16px; }
+      .step .step-no { font-family: var(--mono); font-size: 0.85rem; color: var(--ember); display: block; margin-bottom: 8px; }
+      .step h3 { font-family: var(--serif); font-size: 1.4rem; font-weight: 600; margin: 0 0 8px; }
+      .step p { margin: 0; color: var(--ink-soft); font-size: 0.99rem; }
+      .step .opt { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-faint); }
+
+      /* proof */
+      .proof { background: var(--pine); color: var(--pine-text); }
+      .proof-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 52px; align-items: start; }
+      @media (max-width: 900px) { .proof-grid { grid-template-columns: 1fr; gap: 28px; } }
+      .proof h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(1.9rem, 3.6vw, 2.7rem); line-height: 1.12; margin: 0 0 16px; letter-spacing: -0.01em; }
+      .proof p { color: var(--pine-soft); font-size: 1.08rem; margin: 0 0 16px; }
+      .proof p strong, .proof p a { color: var(--pine-text); }
+      .proof p a { text-decoration-color: var(--ember); text-underline-offset: 3px; }
+      .proof-log { background: var(--pine-2); border-radius: 8px; padding: 22px; font-family: var(--mono); font-size: 0.88rem; line-height: 1.9; }
+      .proof-log .pl-head { color: var(--pine-soft); letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.72rem; margin-bottom: 8px; }
+      .proof-log div span.t { color: var(--ember); margin-right: 10px; }
+      @media (prefers-color-scheme: light) { .proof-log div span.t { color: #eda066; } }
+
+      /* pricing */
+      .price-table { border-top: 2px solid var(--ink); }
+      .price-row { display: grid; grid-template-columns: 1fr auto; gap: 8px 28px; padding: 26px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+      .price-row h3 { font-family: var(--serif); font-size: 1.5rem; font-weight: 600; margin: 0; }
+      .price-row .amount { font-family: var(--serif); font-size: 1.6rem; font-weight: 600; white-space: nowrap; }
+      .price-row .amount small { font-family: var(--sans); font-size: 0.9rem; font-weight: 500; color: var(--ink-faint); }
+      .price-row p { grid-column: 1 / -1; margin: 4px 0 0; color: var(--ink-soft); max-width: 46rem; }
+      @media (max-width: 560px) { .price-row { grid-template-columns: 1fr; } .price-row .amount { font-size: 1.4rem; } }
+      .calc {
+        margin-top: 40px; background: var(--card); border: 1px solid var(--line); border-radius: 8px;
+        padding: 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px;
+      }
+      @media (max-width: 760px) { .calc { grid-template-columns: 1fr; } }
+      .calc h3 { font-family: var(--serif); font-size: 1.35rem; font-weight: 600; margin: 0 0 6px; }
+      .calc p { color: var(--ink-soft); margin: 0 0 18px; font-size: 0.98rem; }
+      .calc label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 8px; }
+      .calc input[type="range"] { width: 100%; min-height: 36px; accent-color: var(--ember); }
+      .calc .readout { font-family: var(--mono); font-size: 0.85rem; color: var(--ink-faint); }
+      .calc-result { align-self: center; }
+      .calc-result .big { font-family: var(--serif); font-size: 2.6rem; font-weight: 600; line-height: 1.05; display: block; }
+      .calc-result .sub { color: var(--ink-soft); display: block; margin-top: 8px; }
+
+      /* faq */
+      .faq { max-width: 46rem; }
+      details { border-top: 1px solid var(--line); }
+      details:last-child { border-bottom: 1px solid var(--line); }
+      summary {
+        cursor: pointer; font-family: var(--serif); font-size: 1.2rem; font-weight: 600;
+        padding: 18px 40px 18px 0; min-height: 44px; list-style: none; position: relative;
+      }
+      summary::-webkit-details-marker { display: none; }
+      summary::after { content: "+"; position: absolute; right: 6px; top: 50%; transform: translateY(-50%); color: var(--ember); font-family: var(--sans); font-weight: 600; }
+      details[open ] summary::after { content: "–"; }
+      details p { margin: 0 0 20px; color: var(--ink-soft); max-width: 42rem; }
+
+      /* final cta + footer */
+      .final { text-align: left; }
+      .final h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(2rem, 4.4vw, 3.2rem); line-height: 1.1; margin: 0 0 16px; letter-spacing: -0.01em; max-width: 22ch; }
+      .final h2 em { font-style: italic; color: var(--ember); }
+      .final p { color: var(--ink-soft); font-size: 1.1rem; max-width: 38rem; margin: 0 0 28px; }
+      footer { border-top: 1px solid var(--line); padding: 34px 0 44px; }
+      .foot-in { display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: baseline; justify-content: space-between; }
+      footer .who { font-family: var(--serif); font-size: 1.05rem; }
+      footer .meta { color: var(--ink-faint); font-size: 0.9rem; }
+      footer a { color: var(--ink); text-decoration-color: var(--ember); text-underline-offset: 3px; padding: 6px 0; display: inline-block; }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar-in">
+        <a class="wordmark" href="index.html">Strange<em>Fawkes</em> Consulting</a>
+        <nav class="topnav" aria-label="Sections">
+          <a class="navlink" href="index.html#work">What it does</a>
+          <a class="navlink" href="index.html#control">Control</a>
+          <a class="navlink" href="process.html">How it works</a>
+          <a class="navlink" href="proof.html">Proof</a>
+          <a class="navlink" href="pricing.html">Pricing</a>
+          <a class="btn btn-ember" href="mailto:james@strangefawkes.com?subject=Discovery%20audit%20inquiry">Book a discovery audit</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top"><!-- PRICING -->
+      <section id="pricing" aria-labelledby="pricing-h">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2 id="pricing-h">What it costs</h2>
+            <p>Consulting-level fees, because you&rsquo;re buying a working system and the training to run it &mdash; not hours. Every build is quoted as a fixed price after the audit.</p>
+          </div>
+          <div class="price-table">
+            <div class="price-row">
+              <h3>Discovery audit</h3>
+              <span class="amount">$250&ndash;$500</span>
+              <p>A working session and a written map of where your office hours are going. The full fee is credited toward your build if you go ahead.</p>
+            </div>
+            <div class="price-row">
+              <h3>Build &amp; train</h3>
+              <span class="amount">$2,500&ndash;$7,500</span>
+              <p>Fixed price, quoted after the audit, depending on scope and integrations. Setup on your systems, training on your real work, staff training, documentation, handover.</p>
+            </div>
+            <div class="price-row">
+              <h3>Care plan</h3>
+              <span class="amount">$300&ndash;$800 <small>/ month, optional</small></span>
+              <p>Tune-ups, new tasks, and someone on call who already knows your setup. Skip it if you&rsquo;d rather run things yourself &mdash; the agent is yours either way.</p>
+            </div>
+          </div>
+
+          <div class="calc" aria-labelledby="calc-h">
+            <div>
+              <h3 id="calc-h">Do the hours math</h3>
+              <p>Slide to roughly how much back-end admin lands on you or your staff each week &mdash; inbox, scheduling, reviews, invoices, paperwork. Be honest; the audit usually finds more.</p>
+              <label for="hoursRange">Back-end admin hours per week: <span id="hoursVal">10</span></label>
+              <input type="range" id="hoursRange" min="1" max="30" step="1" value="10" />
+              <span class="readout">Care plan, for scale: $300&ndash;$800/month, optional.</span>
+            </div>
+            <div class="calc-result" aria-live="polite">
+              <span class="big" id="calcBig">520 hours a year</span>
+              <span class="sub" id="calcSub">That&rsquo;s 13 full work-weeks spent on work an agent can be trained to carry. Recover even a fifth of it and the build has paid for itself.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr class="rule" />
+
+      <!-- WHO IT'S FOR + FAQ -->
+      <section aria-labelledby="faq-h">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2 id="faq-h">Built for owners like you</h2>
+            <p>We work with Evansville-area small businesses &mdash; trades, shops, realtors, restaurants, front offices. If your back end is you, at a laptop, after hours, it fits. A few straight answers:</p>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>Is this a subscription? Am I renting your agent?</summary>
+              <p>No. That model doesn&rsquo;t scale and it isn&rsquo;t what we sell. We build and train <em>your</em> agent, on your systems, and hand it over with documentation. The optional care plan is the only recurring piece, and it&rsquo;s for tune-ups &mdash; not rent.</p>
+            </details>
+            <details>
+              <summary>What if I do the audit and stop there?</summary>
+              <p>Then you keep the written map of where your back-end hours go, and that&rsquo;s a fair outcome. Worst case was always a clearer picture of your own operation. The audit fee is only credited if you proceed to a build.</p>
+            </details>
+            <details>
+              <summary>Will it email my customers without asking me?</summary>
+              <p>Not unless you tell it to. Anything money-related or customer-facing goes out only with a human&rsquo;s approval, until you decide a category is safe to run unattended. Most clients loosen the line over time; some never do. Both are fine.</p>
+            </details>
+            <details>
+              <summary>What happens to my business data?</summary>
+              <p>It stays yours. The agent is trained on your documents and works inside your business. Your data isn&rsquo;t used to train anything for anyone else.</p>
+            </details>
+            <details>
+              <summary>I&rsquo;m not technical. Is that a problem?</summary>
+              <p>No &mdash; training you and your staff to run the agent is part of the build, and the handover includes documentation written for the people who&rsquo;ll actually use it. If you can run your inbox today, you can run this.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <hr class="rule" />
+
+      <!-- FINAL CTA -->
+      <section class="final" aria-labelledby="final-h">
+        <div class="wrap">
+          <h2 id="final-h">Start with the audit. <em>Keep the map either way.</em></h2>
+          <p>Book a discovery audit and we&rsquo;ll sit down and map where your back-end hours actually go. Worst case, you leave with the map. Best case, you get those hours back.</p>
+          <div class="cta-row">
+            <a class="btn btn-ember" href="mailto:james@strangefawkes.com?subject=Discovery%20audit%20inquiry">Book a discovery audit</a>
+            <a class="btn btn-ghost" href="mailto:james@strangefawkes.com">Email james@strangefawkes.com</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap foot-in">
+        <span class="who">James Strange &mdash; StrangeFawkes Consulting</span>
+        <span class="meta">Evansville, Indiana area &middot; <a href="mailto:james@strangefawkes.com">james@strangefawkes.com</a> &middot; Also behind <a href="https://darkmoney.strangefawkes.com">Dark Money</a></span>
+      </div>
+    </footer>
+
+    
+    <script>
+      // Hours calculator: weekly admin hours -> yearly picture.
+      (function () {
+        var range = document.getElementById('hoursRange');
+        var val = document.getElementById('hoursVal');
+        var big = document.getElementById('calcBig');
+        var sub = document.getElementById('calcSub');
+        function update() {
+          var h = parseInt(range.value, 10);
+          var year = h * 52;
+          var weeks = (year / 40).toFixed(1).replace(/\.0$/, '');
+          val.textContent = h;
+          big.textContent = year.toLocaleString('en-US') + ' hours a year';
+          sub.textContent = 'That\'s ' + weeks + ' full work-weeks spent on work an agent can be trained to carry. Recover even a fifth of it and the build has paid for itself.';
+        }
+        range.addEventListener('input', update);
+        update();
+      })();
+    </script>
+
+  </body>
+</html>
