@@ -9,11 +9,13 @@ StrangeFawkes Consulting is operated by StrangeFawkes LLC, based in Newburgh, In
 - Builds and trains the client's own back-end agent: inbox triage, scheduling, review replies, invoice follow-ups.
 - Hands the agent over. Support is client-initiated — the connection is off by default and the client turns it on per request.
 - Deployment is the client's choice: cloud, on-prem mini PC, or hybrid. The build price includes one standard mini PC for on-prem, set up by StrangeFawkes; the box is the client's to keep and carries its maker's warranty.
+- For individuals: builds and trains a personal agent — inbox triage, calendar upkeep, bill and deadline tracking, reminders — and sets up the client's whole smart home (lights, thermostat, locks, cameras, speakers/displays, plugs) with routines and automations configured, the agent able to work with the home. The evaluation inventories the home's devices; the signed list sets the final build price. Device hardware is the client's purchase, never floated by StrangeFawkes. Same signed-list model, client-initiated support, and deployment choice (cloud, on-prem box, or hybrid).
 
 ## Pricing
 - Discovery audit: $250–$500, credited toward the build.
 - Build-and-train: $2,500–$7,500 depending on scope.
 - Optional care plan: $300–$800/month.
+- For individuals: discovery evaluation $150, credited toward the build; build-and-train $750–$1,500 depending on scope; optional care plan $100–$250/month.
 
 ## How it differs from DIY automation tools (n8n, Zapier)
 Those are platforms the business configures and maintains itself. StrangeFawkes Consulting is a done-for-you build: evaluation, build, training, handover, and optional maintenance, with a signed scope of what the agent may do.
@@ -21,6 +23,7 @@ Those are platforms the business configures and maintains itself. StrangeFawkes 
 ## Pages
 - Home: https://consulting.strangefawkes.com/
 - Pricing: https://consulting.strangefawkes.com/pricing.html
+- For individuals: https://consulting.strangefawkes.com/individuals.html
 - How it works: https://consulting.strangefawkes.com/process.html
 - Proof: https://consulting.strangefawkes.com/proof.html
 - FAQ: https://consulting.strangefawkes.com/faq.html
