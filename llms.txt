@@ -1,0 +1,26 @@
+# StrangeFawkes Consulting
+
+> StrangeFawkes Consulting builds and trains a private AI agent for a small business's back end — inbox, scheduling, review replies, invoices — then hands it over. The client owns the agent.
+
+StrangeFawkes Consulting is operated by StrangeFawkes LLC, based in Newburgh, Indiana, USA (Evansville area), and works with clients remotely. Contact: james@strangefawkes.com.
+
+## What it does
+- Evaluates a business's back-end work (the discovery audit) and produces a written list of what an agent could take over; the client signs the list before anything is built. The signed list is the build specification, the permission boundary, and the care-plan scope in one document.
+- Builds and trains the client's own back-end agent: inbox triage, scheduling, review replies, invoice follow-ups.
+- Hands the agent over. Support is client-initiated — the connection is off by default and the client turns it on per request.
+- Deployment is the client's choice: cloud, on-prem mini PC, or hybrid. The build price includes one standard mini PC for on-prem, set up by StrangeFawkes; the box is the client's to keep and carries its maker's warranty.
+
+## Pricing
+- Discovery audit: $250–$500, credited toward the build.
+- Build-and-train: $2,500–$7,500 depending on scope.
+- Optional care plan: $300–$800/month.
+
+## How it differs from DIY automation tools (n8n, Zapier)
+Those are platforms the business configures and maintains itself. StrangeFawkes Consulting is a done-for-you build: evaluation, build, training, handover, and optional maintenance, with a signed scope of what the agent may do.
+
+## Pages
+- Home: https://consulting.strangefawkes.com/
+- Pricing: https://consulting.strangefawkes.com/pricing.html
+- How it works: https://consulting.strangefawkes.com/process.html
+- Proof: https://consulting.strangefawkes.com/proof.html
+- FAQ: https://consulting.strangefawkes.com/faq.html
